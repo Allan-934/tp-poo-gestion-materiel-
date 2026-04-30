@@ -25,7 +25,7 @@ namespace TpGestionMateriel.App
 
         public Materiel RechercherParReference(string reference)
         {
-            return materiels.Find(m => m.Reference == reference);
+            return materiels.Find(m => m.Reference == reference);                
         }
 
         public bool EmprunterMateriel(string reference)
